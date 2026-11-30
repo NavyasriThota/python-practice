@@ -67,3 +67,11 @@ for i in (1,2,3,4,5):
     print(i)
 
 #pass
+
+
+
+#while loop 
+i =1 
+while i < 4:
+    print(i)
+    i +=1

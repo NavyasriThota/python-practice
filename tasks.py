@@ -121,3 +121,5 @@ if tip_percentage < 0 or tip_percentage > 100:
     print("Invalid tip percentage")
 else:
     print("Valid tip percentage")
+
+
